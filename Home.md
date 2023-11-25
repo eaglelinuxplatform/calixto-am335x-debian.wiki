@@ -11,8 +11,8 @@ This Wiki Page will guide you to
 At present , following products are supported by Calixto on Debian
 
 * [AM335X VERSA NXT SOM](https://github.com/eaglelinuxplatform/calixto-am335x-debian/wiki/am335x‐versa‐nxt)
-* [AM335X STAMP NXT SOM](https://bitbucket.org/calixtolinuxplatform/calixto-am335x-debian/wiki/am335x-stamp-nxt)
-* [Calixto IoT Gateway M1](https://bitbucket.org/calixtolinuxplatform/calixto-am335x-debian/wiki/calixto-IoT-Gateway-M1)
+* [AM335X STAMP NXT SOM](https://github.com/eaglelinuxplatform/calixto-am335x-debian/wiki/am335x-stamp-nxt)
+* [Calixto IoT Gateway M1](https://github.com/eaglelinuxplatform/calixto-am335x-debian/wiki/calixto-IoT-Gateway-M1)
 
 Go to the website and check all of the product's features
 
