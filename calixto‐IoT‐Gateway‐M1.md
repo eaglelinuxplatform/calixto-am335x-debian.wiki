@@ -21,7 +21,7 @@ $ tar -xvf gcc-linaro-arm-linux-gnueabihf-4.9-2014.09_linux.tar.xz
 $ cd /home/{USER}/                #USER -- user name of the host machine
 $ mkdir calixto_workdir
 $ cd calixto_workdir
-$ git clone https://calixtolinuxplatform@bitbucket.org/calixtolinuxplatform/calixto-am335x-debian.git/
+$ git clone https://github.com/eaglelinuxplatform/calixto-am335x-debian.git
 $ cd calixto-am335x-debian
 ```
 
