@@ -162,4 +162,4 @@ Stop bits : 1
 ```
 
 ## **Functional/Interface** ##
-* [Calixto-IoT-Gateway-M1](https://github.com/eaglelinuxplatform/calixto-am335x-debian/wiki/calixto-IoT-Gateway-M1-Peripherals)
+* [Calixto-IoT-Gateway-M1](https://github.com/eaglelinuxplatform/calixto-am335x-debian/wiki/calixto‐IoT‐Gateway‐M1‐Peripherals)
