@@ -16,7 +16,7 @@ At present , following products are supported by Calixto on Debian
 
 Go to the website and check all of the product's features
 
-* [Calixto Products](http://www.calixtosystems.com/products/)
+* [Calixto Products](https://www.calixtosystems.com/?product_cat=system-on-module-powerful-faster-to-market)
 
 
 Go to the wiki 
