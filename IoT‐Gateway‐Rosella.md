@@ -23,6 +23,7 @@ $ mkdir calixto_workdir
 $ cd calixto_workdir
 $ git clone https://github.com/eaglelinuxplatform/calixto-am335x-debian.git
 $ cd calixto-am335x-debian
+$ git checkout 4.19.94
 ```
 
  > Clone the Linux Source Repository
@@ -31,7 +32,6 @@ $ cd calixto-am335x-debian
 $ git clone https://calixtolinuxplatform@bitbucket.org/calixtolinuxplatform/linux-calixto-am335x.git
 $ cd linux-calixto-am335x
 $ git checkout 4.19.94
-
 ```
 
 
