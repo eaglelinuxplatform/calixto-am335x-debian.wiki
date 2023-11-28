@@ -25,13 +25,6 @@ $ git clone https://github.com/eaglelinuxplatform/calixto-am335x-debian.git
 $ cd calixto-am335x-debian
 ```
 
-> Clone the U-boot Source Repository
-
-```
-$ git clone https://bitbucket.org/calixtolinuxplatform/u-boot-2013.10-calixto.git
-
-```
-
  > Clone the Linux Source Repository
 
 ```
@@ -57,17 +50,6 @@ $ cp ../linux-4.1.18_configs/stamp-nxt{DDR}/am335x-calixto-stamp-nxt.dts arch/ar
 ```
 $ cd ../calixto-image/stamp-nxt{DDR}/           #DDR values are 256, 512, 1024
 $ cp /home/{USER}/Downloads/rootfs.tar ./       #USER -- user name of the host machine
-
-```
-
-
-
-## **Compiling the Uboot** ##
-
-> Enter into U-boot directory
-
-```
-$ cd ../../u-boot-2013.10-calixto
 
 ```
 
