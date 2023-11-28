@@ -30,7 +30,7 @@ $ cd calixto-am335x-debian
 ```
 $ git clone https://calixtolinuxplatform@bitbucket.org/calixtolinuxplatform/linux-calixto-am335x.git
 $ cd linux-calixto-am335x
-$ git checkout 4.1.18
+$ git checkout 4.19.94
 
 ```
 
