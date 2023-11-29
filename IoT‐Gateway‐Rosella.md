@@ -52,15 +52,6 @@ $ cp /home/{USER}/Downloads/rootfs.tar ./                  #USER -- user name of
 
 ```
 
-> Setting Up ToolChain for Building U-boot
-
-```
-$ export PATH=/opt/gcc-linaro-arm-linux-gnueabihf-4.9-2014.09_linux/bin:$PATH
-$ export ARCH=arm
-$ export CROSS_COMPILE=arm-linux-gnueabihf-
-
-```
-
 ## **Compiling the Linux Kernel** ##
 
  > Enter into Linux Kernel directory
