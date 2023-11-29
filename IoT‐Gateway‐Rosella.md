@@ -24,6 +24,7 @@ $ cd calixto_workdir
 $ git clone https://github.com/eaglelinuxplatform/calixto-am335x-debian.git
 $ cd calixto-am335x-debian
 $ git checkout 4.19.94
+$ cd ..
 ```
 
  > Clone the Linux Source Repository
@@ -34,12 +35,11 @@ $ cd linux-calixto-am335x
 $ git checkout 4.19.94
 ```
 
-
 > Copy configuration and device tree files [Check Gateway's DDR configuration and select config directory]
 
 ```
-$ cp ../linux-configs/IoT-gateway-rosella{DDR}/iot_gateway_rosella_defconfig arch/arm/configs/    #{DDR} values are 256, 512, 1024
-$ cp ../linux-configs/IoT-gateway-rosella{DDR}/iot-gateway-rosella.dts arch/arm/boot/dts/
+$ cp ../calixto-am335x-debian/linux-configs/IoT-gateway-rosella{DDR}/iot_gateway_rosella_defconfig arch/arm/configs/    #{DDR} values are 256, 512, 1024
+$ cp ../calixto-am335x-debian/linux-configs/IoT-gateway-rosella{DDR}/iot-gateway-rosella.dts arch/arm/boot/dts/
 ```
 
   > Download and copy the Debian filesystem to image directory [Check Gateway's DDR configuration and select image directory]
@@ -47,7 +47,7 @@ $ cp ../linux-configs/IoT-gateway-rosella{DDR}/iot-gateway-rosella.dts arch/arm/
 * [Debian11 Bullseye](https://drive.google.com/file/d/1QPTUzBgvakrcRSoDc-XF3MUZtN7fhZo0/view?usp=sharing)
 
 ```
-$ cd ../calixto-images/IoT-gateway-rosella{DDR}/           #{DDR} values are 256, 512, 1024
+$ cd ../calixto-am335x-debian/calixto-images/IoT-gateway-rosella{DDR}/           #{DDR} values are 256, 512, 1024
 $ cp /home/{USER}/Downloads/rootfs.tar ./                  #USER -- user name of the host machine
 
 ```
@@ -57,7 +57,7 @@ $ cp /home/{USER}/Downloads/rootfs.tar ./                  #USER -- user name of
  > Enter into Linux Kernel directory
 
 ```
-$ cd ../../linux-calixto-am335x
+$ cd /home/{USER}/calixto_workdir/linux-calixto-am335x
 
 ```
 
@@ -74,7 +74,7 @@ $ export CROSS_COMPILE=arm-linux-gnueabihf-
 
 ```
 $ make distclean
-$ make calixto_stamp_nxt_defconfig 
+$ make iot_gateway_rosella_defconfig 
 ```
 
 >Compiling Kernel Source, Device tree and Kernel modules
@@ -90,7 +90,7 @@ $ make
 
 Compile DTB Files
 -----------------
-$ make dtbs am335x-calixto-stamp-nxt.dtb
+$ make dtbs iot-gateway-rosella.dtb
 
 Compile the Kernel modules
 ---------------------------
@@ -103,7 +103,7 @@ $ make modules
  > Insert SD card to Host and run sd card preperation script. (SD Card size should be 4GB minimum)
 
 ```
-$ cd ../calixto-images/stamp-nxt{DDR}/               #DDR values are 256, 512, 1024
+$ cd /home/{USER}/calixto_workdir/calixto-am335x-debian/calixto-images/IoT-gateway-rosella{DDR}/               #DDR values are 256, 512, 1024
 $ chmod +x create-sdcard-boot.sh
 $ ./create-sdcard-boot.sh
 
@@ -116,9 +116,9 @@ Follow the instruction in Script.
 ```
 Remove SD card and Re-insert again
 
-$ cd ../../linux-calixto-am335x/
-$ cp arch/arm/boot/zImage /media/{USER}/rootfs/boot/                             #USER -- user name of the host machine
-$ cp arch/arm/boot/dts/am335x-calixto-stamp-nxt.dtb /media/{USER}/rootfs/boot     
+$ cd /home/{USER}/calixto_workdir/linux-calixto-am335x                                                 #USER -- user name of the host machine
+$ cp arch/arm/boot/zImage /media/{USER}/rootfs/boot/                             
+$ cp arch/arm/boot/dts/iot-gateway-rosella.dtb /media/{USER}/rootfs/boot/am335x-calixto-stamp-nxt.dtb     
 ```
 
  > Install Kernel modules
