@@ -35,21 +35,20 @@ $ git checkout 4.19.94
 ```
 
 
-> Copy configuration and device tree files [Check SOM's DDR configuration and select config directory]
+> Copy configuration and device tree files [Check Gateway's DDR configuration and select config directory]
 
 ```
-$ cp ../linux-4.1.18_configs/stamp-nxt{DDR}/calixto_stamp_nxt_defconfig arch/arm/configs/    #DDR values are 256, 512, 1024
-$ cp ../linux-4.1.18_configs/stamp-nxt{DDR}/am335x-calixto-stamp-nxt.dts arch/arm/boot/dts/
+$ cp ../linux-configs/IoT-gateway-rosella{DDR}/iot_gateway_rosella_defconfig arch/arm/configs/    #{DDR} values are 256, 512, 1024
+$ cp ../linux-configs/IoT-gateway-rosella{DDR}/iot-gateway-rosella.dts arch/arm/boot/dts/
 ```
 
-  > Download and copy the Debian filesystem to image directory [Check SOM's DDR configuration and select image directory]
+  > Download and copy the Debian filesystem to image directory [Check Gateway's DDR configuration and select image directory]
 
-* [Debian10 Buster](https://drive.google.com/file/d/1yU7ObDoQWC9lnNHMHio6iCGytJocfjGj/view?usp=sharing)
 * [Debian11 Bullseye](https://drive.google.com/file/d/1QPTUzBgvakrcRSoDc-XF3MUZtN7fhZo0/view?usp=sharing)
 
 ```
-$ cd ../calixto-image/stamp-nxt{DDR}/           #DDR values are 256, 512, 1024
-$ cp /home/{USER}/Downloads/rootfs.tar ./       #USER -- user name of the host machine
+$ cd ../calixto-images/IoT-gateway-rosella{DDR}/           #{DDR} values are 256, 512, 1024
+$ cp /home/{USER}/Downloads/rootfs.tar ./                  #USER -- user name of the host machine
 
 ```
 
@@ -61,20 +60,6 @@ $ export ARCH=arm
 $ export CROSS_COMPILE=arm-linux-gnueabihf-
 
 ```
-
->Setting up the U-boot configuration for first time
-
-```
-$ make clean
-$ make make am335x_calixto_stamp_nxt_ddr{DDR}_config     #DDR values are 256, 512, 1024  
-```
-
->Compiling U-boot Source
-
-```
-$ make
-```
-
 
 ## **Compiling the Linux Kernel** ##
 
