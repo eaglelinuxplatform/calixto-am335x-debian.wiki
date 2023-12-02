@@ -131,7 +131,7 @@ $ make modules_install INSTALL_MOD_PATH=/media/{USER}/rootfs             #USER -
 
    > Insert SD card on SD card connector 
 
-   > Connect 12V DC power supply to J1 connector
+   > Connect 5V DC power supply to Power Jack(J1 connector)
 
 ```
 Login details
@@ -142,13 +142,13 @@ Root Password : root
 Default Username : calixto_admin
 Default Password : calixto123
 ```
-   > Connect Gateway to your network using LAN Cable / USB to UART convertor on connector J3
+   > Connect Gateway to network using LAN Cable or connect Gateway to PC using "USB to UART convertor" on connector J7
 
 ```
 LAN settings
 ----------------------------------
 Software: Putty
-Host    : CalixtoIoTGateway.Local
+Host    : calixto-debian.Local
 Port    : 22
 
 Uart settings
