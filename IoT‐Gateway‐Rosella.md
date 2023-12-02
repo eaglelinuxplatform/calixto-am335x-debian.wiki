@@ -148,7 +148,7 @@ Default Password : calixto123
 LAN settings
 ----------------------------------
 Software: Putty
-Host    : calixto-debian.Local
+Host    : calixto-debian.local
 Port    : 22
 
 Uart settings
