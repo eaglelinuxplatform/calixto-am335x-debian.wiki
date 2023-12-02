@@ -44,7 +44,7 @@ $ cp ../calixto-am335x-debian/linux-configs/IoT-gateway-rosella{DDR}/iot-gateway
 
   > Download and copy the Debian filesystem to image directory [Check Gateway's DDR configuration and select image directory]
 
-* [Debian11 Bullseye](https://drive.google.com/file/d/1QPTUzBgvakrcRSoDc-XF3MUZtN7fhZo0/view?usp=sharing)
+* [Debian11 Bullseye](https://drive.google.com/file/d/1HQ86UJhXkw5f4OQl7hHIUYguJUsjhHgq/view?usp=drive_link)
 
 ```
 $ cd ../calixto-am335x-debian/calixto-images/IoT-gateway-rosella{DDR}/           #{DDR} values are 256, 512, 1024
