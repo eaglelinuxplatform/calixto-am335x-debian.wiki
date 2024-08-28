@@ -1,6 +1,7 @@
-# **Introduction** #
-
-  Calixto System’s optimum SOMs are ideal “Brain” for customer’s product development. Right processor selection, availability of extensive interfaces and optimum design makes our SOM scalable and yet affordable.
+# Introduction
+- - -
+Calixto System's optimal System-on-Modules (SOMs) serve as the ideal "brain" for customer product development. The careful selection of processors, the availability of extensive interfaces, and an optimized design contribute to the scalability and affordability of our SOMs.
+- - -
 
 This Wiki Page will guide you to 
 
