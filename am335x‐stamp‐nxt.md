@@ -23,6 +23,7 @@ $ mkdir calixto_workdir
 $ cd calixto_workdir
 $ git clone https://github.com/eaglelinuxplatform/calixto-am335x-debian.git
 $ cd calixto-am335x-debian
+$ git checkout 4.19.94
 ```
 
 > Clone the U-boot Source Repository
@@ -37,7 +38,7 @@ $ git clone https://bitbucket.org/calixtolinuxplatform/u-boot-2013.10-calixto.gi
 ```
 $ git clone https://calixtolinuxplatform@bitbucket.org/calixtolinuxplatform/linux-calixto-am335x.git
 $ cd linux-calixto-am335x
-$ git checkout 4.1.18
+$ git checkout 4.19.94
 
 ```
 
@@ -52,7 +53,7 @@ $ cp ../linux-4.1.18_configs/stamp-nxt{DDR}/am335x-calixto-stamp-nxt.dts arch/ar
   > Download and copy the Debian filesystem to image directory [Check SOM's DDR configuration and select image directory]
 
 * [Debian10 Buster](https://drive.google.com/file/d/1yU7ObDoQWC9lnNHMHio6iCGytJocfjGj/view?usp=sharing)
-* [Debian11 Bullseye](https://drive.google.com/file/d/1QPTUzBgvakrcRSoDc-XF3MUZtN7fhZo0/view?usp=sharing)
+* [Debian11 Bullseye](https://drive.google.com/file/d/1HQ86UJhXkw5f4OQl7hHIUYguJUsjhHgq/view?usp=drive_link)
 
 ```
 $ cd ../calixto-image/stamp-nxt{DDR}/           #DDR values are 256, 512, 1024
@@ -184,14 +185,9 @@ Root Password : root
 Default Username : calixto_admin
 Default Password : calixto123
 ```
-   > Connect Gateway to your network using LAN Cable / USB to UART convertor on connector J3
+   > Connect Board to PC using USB to UART convertor 
 
 ```
-LAN settings
-----------------------------------
-Software: Putty
-Host    : CalixtoIoTGateway.Local
-Port    : 22
 
 Uart settings
 -----------------------------------
