@@ -46,8 +46,8 @@ $ git checkout 4.19.94
 > Copy configuration and device tree files [Check SOM's DDR configuration and select config directory]
 
 ```
-$ cp ../linux-4.1.18_configs/stamp-nxt{DDR}/calixto_stamp_nxt_defconfig arch/arm/configs/    #DDR values are 256, 512, 1024
-$ cp ../linux-4.1.18_configs/stamp-nxt{DDR}/am335x-calixto-stamp-nxt.dts arch/arm/boot/dts/
+$ cp ../linux-configs/stamp-nxt{DDR}/calixto_stamp_nxt_defconfig arch/arm/configs/    #DDR values are 256, 512, 1024
+$ cp ../linux-configs/stamp-nxt{DDR}/am335x-calixto-stamp-nxt.dts arch/arm/boot/dts/
 ```
 
   > Download and copy the Debian filesystem to image directory [Check SOM's DDR configuration and select image directory]
